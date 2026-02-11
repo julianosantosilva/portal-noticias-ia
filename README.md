@@ -1,48 +1,61 @@
-# 🤖 IA News - Portal de Notícias sobre Inteligência Artificial
+# Portal de Notícias sobre Inteligência Artificial
 
-Portal completo de notícias focado em Inteligência Artificial, Machine Learning, Robótica e tecnologias emergentes.
+Portal moderno de notícias focado em Inteligência Artificial, com design elegante e funcionalidades completas.
 
-## ✨ Funcionalidades
+## 🚀 Funcionalidades
 
-- 📰 Sistema completo de notícias
-- 🏷️ Categorias (ChatGPT, ML, Robótica, Ética, IA Generativa)
-- 🔍 Sistema de busca
-- ❤️ Sistema de likes
-- 📊 Contador de visualizações
-- 🏆 Notícias em destaque
-- 🏷️ Sistema de tags
-- 📱 Design responsivo
+- 📰 Sistema completo de notícias sobre IA
+- 🎨 Design moderno com gradiente roxo/azul e glassmorphism
+- 🔍 Sistema de busca por título, resumo e conteúdo
+- 📂 5 categorias: ChatGPT & LLMs, Machine Learning, Robótica, Ética em IA, IA Generativa
+- 👍 Sistema de likes e contador de visualizações
+- 🏷️ Tags para organização de conteúdo
+- 📱 Layout responsivo
+- 🖼️ Imagens em 4K de alta qualidade
 
-## 🚀 Como Usar Localmente
+## 🛠️ Tecnologias
+
+- Python 3.13
+- Flask 3.0.0
+- SQLAlchemy
+- SQLite
+- HTML5/CSS3
+
+## 📦 Instalação Local
 
 ```bash
-# Instalar dependências
+# Clone o repositório
+git clone https://github.com/julianosantosilva/portal-noticias-ia.git
+cd portal-noticias-ia
+
+# Crie ambiente virtual
+python -m venv venv
+venv\Scripts\activate  # Windows
+
+# Instale dependências
 pip install -r requirements.txt
 
-# Executar
+# Execute
 python app.py
-
-# Acessar
-http://localhost:5000
 ```
 
-## 📊 Estrutura
+Acesse: http://localhost:5000
 
-- **Categorias**: ChatGPT & LLMs, Machine Learning, Robótica, Ética em IA, IA Generativa
-- **6 notícias exemplo** já cadastradas
-- **Sistema de ranking** por visualizações e likes
+## 🌐 Deploy no Render
 
-## 🌐 Deploy
+1. Crie conta no [Render](https://render.com)
+2. Conecte seu repositório GitHub
+3. Configure:
+   - Build Command: `pip install -r requirements.txt`
+   - Start Command: `gunicorn app:app`
+4. Deploy automático!
 
-Pronto para deploy no Render, Heroku ou qualquer plataforma Python.
+## 👤 Autor
 
-## 🎨 Tecnologias
+Juliano da Silva Santos
+- Email: juliano.intermat@gmail.com
+- GitHub: [@julianosantosilva](https://github.com/julianosantosilva)
 
-- Python 3
-- Flask
-- SQLAlchemy
-- Bootstrap 5
-- SQLite
+## 📄 Licença
 
----
-© 2026 IA News - Seu portal de notícias sobre Inteligência Artificial
+MIT License
