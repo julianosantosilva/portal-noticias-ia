@@ -1,0 +1,87 @@
+═══════════════════════════════════════════════════════════════
+  COMANDOS PARA COLOCAR O PORTAL DE NOTÍCIAS IA NO AR
+═══════════════════════════════════════════════════════════════
+
+PASSO 1: CRIAR REPOSITÓRIO NO GITHUB
+────────────────────────────────────────────────────────────────
+Abra este link no navegador:
+https://github.com/new
+
+Preencha:
+- Repository name: portal-noticias-ia
+- Public (deixe marcado)
+- NÃO marque "Add a README file"
+- Clique em "Create repository"
+
+
+PASSO 2: CONECTAR SEU CÓDIGO AO GITHUB
+────────────────────────────────────────────────────────────────
+Copie e execute estes comandos (um de cada vez):
+
+git remote add origin https://github.com/julianosantosilva/portal-noticias-ia.git
+git branch -M main
+git push -u origin main
+
+ATENÇÃO: Vai pedir usuário e senha
+- Usuário: julianosantosilva
+- Senha: Você precisa criar um Personal Access Token
+
+Como criar o token:
+1. Acesse: https://github.com/settings/tokens
+2. Clique "Generate new token (classic)"
+3. Marque apenas "repo"
+4. Clique "Generate token"
+5. COPIE O TOKEN (você não verá ele novamente!)
+6. Use este token como senha quando o git pedir
+
+
+PASSO 3: FAZER DEPLOY NO RENDER
+────────────────────────────────────────────────────────────────
+1. Acesse: https://render.com
+2. Clique "Sign Up" ou "Log In"
+3. Escolha "Sign in with GitHub"
+4. Autorize o Render a acessar seus repositórios
+5. No dashboard, clique "New +" → "Web Service"
+6. Procure "portal-noticias-ia" na lista
+7. Clique "Connect"
+8. Preencha os campos:
+   
+   Name: portal-noticias-ia
+   Region: Oregon (US West)
+   Branch: main
+   Runtime: Python 3
+   Build Command: pip install -r requirements.txt
+   Start Command: gunicorn app:app
+   Instance Type: Free
+
+9. Clique "Create Web Service"
+
+
+PASSO 4: AGUARDAR
+────────────────────────────────────────────────────────────────
+O Render vai:
+- Baixar seu código do GitHub
+- Instalar as dependências
+- Iniciar o aplicativo
+
+Isso leva 3-5 minutos.
+
+Quando aparecer "Live" com um ✓ verde, está pronto!
+
+
+SEU SITE ESTARÁ EM:
+────────────────────────────────────────────────────────────────
+https://portal-noticias-ia.onrender.com
+
+(ou o nome que você escolheu)
+
+
+═══════════════════════════════════════════════════════════════
+  DÚVIDAS?
+═══════════════════════════════════════════════════════════════
+
+Se der erro, verifique:
+1. Todos os arquivos foram enviados ao GitHub?
+2. O Procfile existe?
+3. O requirements.txt está correto?
+4. Veja os logs no Render para detalhes do erro
